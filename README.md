@@ -32,6 +32,14 @@ Instead of spending 30+ minutes setting up boilerplate, ask Claude to build your
 
 Place the skill folder in your Claude Code skills directory:
 
+You can also add this repo via:
+
+```bash
+npx skills add codewithhashim/express-backend-starter-skill
+```
+
+Or clone it manually:
+
 ```bash
 git clone https://github.com/codewithhashim/express-backend-starter-skill.git
 # Move to your Claude Code skills directory
